@@ -24,7 +24,6 @@ To this goal I was involved in setting up a community called [lean-ja](https://d
 * [「Lean でのドキュメント・教科書作成ツール」](./assets/PPL2025.pdf) / [第27回プログラミングおよびプログラミング言語ワークショップ（PPL 2025）](https://jssst-ppl.org/workshop/2025/program.html#pgroup-A)
 * [Lean言語は新世代の純粋関数型言語になれるか？](./assets/fp_matsuri_2025.pdf) / [関数型まつり2025](https://fortee.jp/2025fp-matsuri)
 * [Leanで本を執筆する](./assets/TPP2025.pdf) / [TPP2025](https://tpp2025.blogspot.com/)
-  * これはPPL2025での発表と本質的に同じ内容
 * [Lean プロジェクトの依存関係を 自動更新する](./assets/lambda_kansai_2026.pdf) / [λ Kansai in Winter 2026](https://lambda-kansai.connpass.com/event/370812/)
 * [Lean は証明の正しさを確認するためだけのツール…って思ってませんか？](./assets/ai4math7.pdf) / [AI for Math 勉強会 第二回](https://aiformath.jp/meetings/2026-07-17-02/)
 * [Lean で手続き的プログラムの証明が書けるようになった](./assets/TPP2026.pdf) / [TPP2026](https://auto-res.github.io/tpp2026/ja/)
